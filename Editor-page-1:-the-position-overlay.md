@@ -1,3 +1,5 @@
+# Section 1: The position overlay
+
 The position overlay tells you information about where you are in the world space, as well as what you're looking at. Each section is labelled for clarity. You can turn the overlay on and off by clicking the helpfully named button
 
 <p align="center">
