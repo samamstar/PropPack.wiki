@@ -16,3 +16,6 @@ The position overlay tells you information about where you are in the world spac
     - Component class is like actor class, but for the component!
 - Fig. 1.6: This item only appears when the component class is staticMeshActor. It is the path to the mesh which the component represents inside the game files
 
+# Example
+
+![ExampleImg](https://github.com/samamstar/PropPack/blob/main/WikiMedia/EditorGuide/CoordOverlayExample.png?raw=true "An example of the overlay in action")
